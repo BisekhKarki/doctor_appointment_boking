@@ -9,7 +9,7 @@ export default function AboutPage() {
       <Navbar />
 
       {/* Hero */}
-      <section className="hero-gradient medical-pattern py-20">
+      <section className="bg-linear-to-r from-blue-600 to-teal-600  py-20">
         <div className="max-w-4xl mx-auto px-4 text-center text-white">
           <h1 className="text-4xl md:text-5xl font-bold font-display mb-4">
             About MediBook
@@ -40,7 +40,7 @@ export default function AboutPage() {
                   "Secure patient data management",
                 ].map((item) => (
                   <div key={item} className="flex items-center gap-2 text-gray-600">
-                    <CheckCircle size={18} className="text-green-500 flex-shrink-0" />
+                    <CheckCircle size={18} className="text-green-500 shrink-0" />
                     {item}
                   </div>
                 ))}
