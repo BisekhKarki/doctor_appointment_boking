@@ -1,0 +1,15 @@
+Installing the dependencies
+1. Open a new terminal
+2. type npm install --legacy-peer-deps
+
+
+Running the database
+1. npm run db:generate
+2. npm run db:push
+3. node prisma/seed.ts (this creates a demo accounts and dummy data)
+
+
+
+Running the project
+1. Open new terminal 
+2. type npm run dev
